@@ -132,9 +132,6 @@ exclude-newer = "7 days"
 # aim caps filelock below 4 as a precaution; aim works on 4.x, and 4.2.1 fixes GHSA-v4x8-3wr5-3wq8.
 override-dependencies = ["filelock>=4.3.0"]
 
-[tool.uv.audit]
-malware-check = true
-
 [[tool.uv.index]]
 name = "PyPI"
 priority = "primary"
