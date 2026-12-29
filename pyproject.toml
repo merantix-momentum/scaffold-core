@@ -128,6 +128,7 @@ docs = [
 ]
 
 [tool.uv]
+exclude-newer = "7 days"
 # aim caps filelock below 4 as a precaution; aim works on 4.x, and 4.2.1 fixes GHSA-v4x8-3wr5-3wq8.
 override-dependencies = ["filelock>=4.3.0"]
 
@@ -141,6 +142,7 @@ name = "mxm-pypi-registry"
 url = "https://europe-west1-python.pkg.dev/mx-labs-devops/labs-pypi-registry/simple"
 explicit = true
 authenticate = "always"
+exclude-newer = false
 
 [tool.uv.sources]
 sphinx-mx-theme = { index = "mxm-pypi-registry" }
